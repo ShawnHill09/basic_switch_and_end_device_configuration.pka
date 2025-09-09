@@ -1,0 +1,2 @@
+# basic_switch_and_end_device_configuration.pka
+basic_switch_and_end_device_configuration.pka
